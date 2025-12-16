@@ -1,0 +1,32 @@
+[
+    {
+        "book_id": "B001",
+        "member_id": "M004",
+        "issue_date": "2025-12-08",
+        "return_date": null
+    },
+    {
+        "book_id": "B004",
+        "member_id": "M003",
+        "issue_date": "2025-12-11",
+        "return_date": "2025-12-15"
+    },
+    {
+        "book_id": "B006",
+        "member_id": "M005",
+        "issue_date": "2025-12-12",
+        "return_date": null
+    },
+    {
+        "book_id": "B005",
+        "member_id": "M001",
+        "issue_date": "2025-12-15",
+        "return_date": "2025-12-16"
+    },
+    {
+        "book_id": "B002",
+        "member_id": "M001",
+        "issue_date": "2025-12-16",
+        "return_date": null
+    }
+]

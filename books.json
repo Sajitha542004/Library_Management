@@ -1,0 +1,38 @@
+[
+    {
+        "id": "B001",
+        "title": "The Little Prince",
+        "author": "Antoine de Saint-Exupery",
+        "available": true
+    },
+    {
+        "id": "B002",
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "available": false
+    },
+    {
+        "id": "B003",
+        "title": "The Jungle Book",
+        "author": "Rudard Kipling",
+        "available": false
+    },
+    {
+        "id": "B004",
+        "title": "The Giving Tree",
+        "author": "Shel Silverstein",
+        "available": true
+    },
+    {
+        "id": "B005",
+        "title": "Python Crash Course",
+        "author": "Eric Matthes",
+        "available": true
+    },
+    {
+        "id": "B006",
+        "title": "Heidi",
+        "author": "Johanna Spyri",
+        "available": false
+    }
+]

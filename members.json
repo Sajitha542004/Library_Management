@@ -1,0 +1,35 @@
+[
+    {
+        "id": "M001",
+        "name": "Anu",
+        "books_issued": [
+            "B002"
+        ]
+    },
+    {
+        "id": "M002",
+        "name": "Abi",
+        "books_issued": [
+            "B001"
+        ]
+    },
+    {
+        "id": "M003",
+        "name": "Sam",
+        "books_issued": []
+    },
+    {
+        "id": "M004",
+        "name": "Shanu",
+        "books_issued": [
+            "B001"
+        ]
+    },
+    {
+        "id": "M005",
+        "name": "Priya",
+        "books_issued": [
+            "B006"
+        ]
+    }
+]
